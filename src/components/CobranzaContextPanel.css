@@ -1,0 +1,131 @@
+/* ================================================================== */
+/*  CobranzaContextPanel — layout helpers (Paste handles the rest)     */
+/* ================================================================== */
+
+.cobranza-theme {
+  width: 100%;
+}
+
+/* ---- Header oscuro ---- */
+.cobranza-header {
+  background: linear-gradient(135deg, #1a1a2e 0%, #2d2d44 100%);
+  color: #ffffff;
+  padding: 14px 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cobranza-header__title {
+  font-size: 15px;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: 0.3px;
+}
+
+.cobranza-header__badge {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+}
+
+.cobranza-header__badge--error {
+  background-color: #e74c3c;
+}
+
+.cobranza-header__badge--new {
+  background-color: #2ecc71;
+}
+
+.cobranza-header__badge--warning {
+  background-color: #f39c12;
+  color: #1a1a2e;
+}
+
+.cobranza-header__badge--info {
+  background-color: #3498db;
+}
+
+.cobranza-header__badge--neutral {
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+/* ---- Contenedor del body ---- */
+.cobranza-body {
+  padding: 1rem;
+}
+
+/* ---- Sección / card ---- */
+.cobranza-section {
+  margin-bottom: 1rem;
+}
+
+/* ---- Campo de solo lectura ---- */
+.cobranza-readonly {
+  margin-bottom: 0.8rem;
+}
+
+.cobranza-readonly__value {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 2px 0 0 0;
+}
+
+.cobranza-readonly__badge {
+  display: inline-block;
+  padding: 3px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+.cobranza-readonly__badge--saldo {
+  background-color: #f0f0ff;
+  color: #6c5ce7;
+}
+
+.cobranza-readonly__badge--motivo {
+  background-color: #fff3e6;
+  color: #e67e22;
+}
+
+/* ---- Input group ---- */
+.cobranza-input-group {
+  margin-bottom: 0.8rem;
+}
+
+/* ---- Acciones (botón + éxito) ---- */
+.cobranza-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+  margin-top: 0.8rem;
+}
+
+/* ---- Mensaje de éxito inline ---- */
+.cobranza-success-text {
+  font-size: 13px;
+  font-weight: 600;
+  color: #10b981;
+  animation: cobranzaFadeIn 0.3s ease-in;
+}
+
+@keyframes cobranzaFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
